@@ -79,7 +79,7 @@ export const content: Record<"he" | "en", SiteContent> = {
     hero: {
       name: "ZoeStudio",
       tagline: "להבין קוד. להבין אנשים.",
-      badges: ["פיתוח ב-Wix", "פיתוח ב-WordPress", "פיתוח Full-Stack", "עמודי נחיתה"],
+      badges: ["פיתוח ב-Wix", "פיתוח ב-WordPress", "פיתוח Full-Stack", "עמודי נחיתה", "Claude Code"],
     },
     whoItsFor: {
       sectionTitle: "עם מי אני עובדת?",
@@ -201,7 +201,7 @@ export const content: Record<"he" | "en", SiteContent> = {
     hero: {
       name: "ZoeStudio",
       tagline: "Understand code. Understand people.",
-      badges: ["Wix Design", "WordPress Design", "Full-Stack Development"],
+      badges: ["Wix Design", "WordPress Design", "Full-Stack Development", "Claude Code"],
     },
     whoItsFor: {
       sectionTitle: "Who do I work with?",
