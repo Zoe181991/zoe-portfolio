@@ -49,12 +49,12 @@ export const WebsitesCards: WebsiteCardProps[] = [
   {
     id: 15,
     title: {
-      he: "זואי ברקן - ליווי רגשי בתנועה",
-      en: "Zoe Barkan - Emotional Support Through Movement",
+      he: "ליווי רגשי בתנועה",
+      en: "Emotional Support Through Movement",
     },
     description: {
-      he: "אתר לליווי רגשי בתנועה לילדים",
-      en: "Website",
+      he: "עמוד נחיתה לקליניקה",
+      en: "Landing page",
     },
     image: `/images/projects/websites/zoezoestudio.jpg`,
     link: "https://www.zoezoestudio.com/",
@@ -62,8 +62,8 @@ export const WebsitesCards: WebsiteCardProps[] = [
   {
     id: 7,
     title: {
-      he: "ירדן לוין - קן להפרד",
-      en: "Yarden Levin - A Nest for Parting",
+      he: "ירדן לוין - הקן שלכם",
+      en: "Yarden Levin - Your Nest",
     },
     description: {
       he: "עמוד נחיתה לעו״ד ומגשרת",
