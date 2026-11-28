@@ -21,10 +21,11 @@ export function Card({ title, description, image, link, newWindow }: CardProps) 
       href={link}
       rel="noopener noreferrer"
       target={newWindow ? "_blank" : ""}
-      className="group block w-full aspect-square rounded-2xl bg-white bg-opacity-90 border border-base-4 border-opacity-10 shadow-sm hover:shadow-lg hover:scale-90 transition-all duration-300 overflow-hidden"
+      // Mobile: the invisible square sets a minimum height; long text can make the card taller.
+      className="group grid grid-cols-1 w-full sm:h-full before:content-[''] before:aspect-square before:[grid-area:1/1] sm:before:hidden rounded-2xl bg-white bg-opacity-90 border border-base-4 border-opacity-10 shadow-sm hover:shadow-lg hover:scale-90 transition-all duration-300 overflow-hidden"
     >
-      <div className="flex h-full flex-col">
-        <div className="flex flex-col h-[65%] w-full shrink-0 overflow-hidden">
+      <div className="flex min-w-0 flex-col [grid-area:1/1]">
+        <div className="flex flex-col aspect-[20/13] w-full shrink-0 overflow-hidden">
           <div
             className="flex items-center gap-1.5 px-3 py-2 bg-white border-b border-base-4 border-opacity-10 shrink-0"
             style={{ direction: "ltr" }}
@@ -44,7 +45,7 @@ export function Card({ title, description, image, link, newWindow }: CardProps) 
           </div>
         </div>
 
-        <div className="flex-1 min-h-0 flex flex-col items-center gap-2 p-5 pb-[10px] overflow-hidden text-center">
+        <div className="flex-auto min-h-fit flex flex-col items-center gap-2 p-5 pb-[10px] overflow-hidden text-center">
           <h3 className="text-base md:text-lg font-bold text-base-4 leading-tight line-clamp-2">
             {title[language]}
           </h3>

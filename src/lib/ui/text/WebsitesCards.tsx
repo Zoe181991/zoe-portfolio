@@ -47,6 +47,19 @@ export const WebsitesCards: WebsiteCardProps[] = [
     link: "https://www.yuvaltamarkin.com/",
   },
   {
+    id: 15,
+    title: {
+      he: "זואי ברקן - ליווי רגשי בתנועה",
+      en: "Zoe Barkan - Emotional Support Through Movement",
+    },
+    description: {
+      he: "אתר לליווי רגשי בתנועה לילדים",
+      en: "Website",
+    },
+    image: `/images/projects/websites/zoezoestudio.jpg`,
+    link: "https://www.zoezoestudio.com/",
+  },
+  {
     id: 7,
     title: {
       he: "ירדן לוין - קן להפרד",
